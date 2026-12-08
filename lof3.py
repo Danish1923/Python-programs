@@ -1,4 +1,4 @@
-#Largest among three numbers
+#Largest of three numbers
 num1 = int(input())
 num2 = int(input())
 num3 = int(input())
